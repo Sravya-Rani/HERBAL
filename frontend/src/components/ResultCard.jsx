@@ -4,9 +4,15 @@ const ResultCard = ({ data }) => {
   return (
     <div style={styles.card}>
       <h3>✅ Herb Identified</h3>
+<<<<<<< HEAD
       <p><strong>Common Name:</strong> {data.name}</p>
       <p><strong>Scientific Name:</strong> {data.scientific_name}</p>
       <p><strong>Use:</strong> {data.use}</p>
+=======
+      <p><strong>Common Name:</strong> {data.common_name}</p>
+      <p><strong>Scientific Name:</strong> {data.scientific_name}</p>
+      <p><strong>Uses:</strong> {data.uses}</p>
+>>>>>>> 4656961 (herbalproject)
     </div>
   );
 };
@@ -25,3 +31,7 @@ const styles = {
 };
 
 export default ResultCard;
+<<<<<<< HEAD
+=======
+
+>>>>>>> 4656961 (herbalproject)
